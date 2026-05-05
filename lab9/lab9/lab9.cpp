@@ -91,7 +91,7 @@ void print_table(StudentTable* table, const char* title) {
     printf("%c\n", 180);
 
     // Данные
-    for (int i = 0; i < table->count; i++) {
+    for (int i = 0; i < table->count1; i++) {
         printf("%c %-20s %c %-10s %c %-12.2f %c %-10d %c\n",
             179, table->students[i].name,
             179, table->students[i].group,
