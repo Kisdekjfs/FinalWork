@@ -11,7 +11,7 @@
 // Структура для хранения данных о студенте
 typedef struct {
     char name[NAME_LEN];
-    char group[GROUP_LEN];
+    char group[GROUP_LEN]; 
     float average_score;
     int scholarship;
 } Student;
