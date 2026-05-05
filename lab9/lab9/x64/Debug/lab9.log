@@ -1,0 +1,12 @@
+﻿  lab9.cpp
+D:\Lab9\lab9\lab9\lab9.cpp(138,40): warning C4305: =: усечение из "double" в "float"
+D:\Lab9\lab9\lab9\lab9.cpp(143,40): warning C4305: =: усечение из "double" в "float"
+D:\Lab9\lab9\lab9\lab9.cpp(148,40): warning C4305: =: усечение из "double" в "float"
+D:\Lab9\lab9\lab9\lab9.cpp(131,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(132,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(136,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(137,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(141,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(142,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(146,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Lab9\lab9\lab9\lab9.cpp(147,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
