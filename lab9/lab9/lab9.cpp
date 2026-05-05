@@ -152,7 +152,7 @@ void demo_data(StudentTable* table) {
 int main() {
     if (count > 0)
     {
-        printf("Первая переменная положительна.\n");
+        printf("Первая переменная положительна.\n"); //проверка на положительность
     }
     setlocale(LC_ALL, "Russian");
     StudentTable table;
